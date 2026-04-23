@@ -5,19 +5,19 @@ cd MicroservicesDemo
 
 dotnet new sln
 
-# tạo 2 service
+1. Tạo 2 service
 
 dotnet new webapi -n UserService
 dotnet new webapi -n PostService
 
-# add vào solution
+2. Add vào solution
 
 dotnet sln add UserService
 dotnet sln add PostService
 
 ## Cài package
 
-# UserService
+1. UserService
 
 cd UserService
 
@@ -26,7 +26,7 @@ dotnet add package Microsoft.EntityFrameworkCore.Sqlite --version 8.0.0
 dotnet add package Microsoft.EntityFrameworkCore.Tools --version 8.0.0
 dotnet add package RabbitMQ.Client --version 6.4.0
 
-# PostService
+2. PostService
 
 cd PostService
 
